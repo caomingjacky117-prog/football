@@ -1,0 +1,490 @@
+﻿id,name,league,team,pos,pass_p90,clr_p90,clr_tot,min
+1532137,Pau Cubarsí,La Liga,Barcelona,34,87.3,4.9,147.0,2708
+828159,Min-Jae Kim,Bundesliga,Bayern München,36,84.1,4.5,80.0,1605
+469700,Jonathan Tah,Bundesliga,Bayern München,36,81.4,5.5,124.0,2019
+1140003,Ilya Zabarnyi,Ligue 1,PSG,34,78.8,3.4,89.0,2387
+504606,Lucas Hernández,Ligue 1,PSG,38,77.4,2.3,44.0,1746
+544693,Amir Rrahmani,Serie A,Napoli,35,77.2,3.6,71.0,1800
+1255209,Lucas Beraldo,Ligue 1,PSG,36,76.6,3.7,65.0,1570
+658554,Dayot Upamecano,Bundesliga,Bayern München,34,76.5,2.6,52.0,1797
+789914,Edmond Tapsoba,Bundesliga,Leverkusen,37,76.5,4.9,140.0,2576
+770881,Achraf Hakimi,Ligue 1,PSG,32,76.0,0.8,12.0,1374
+1050822,Andrew Omobamidele,Ligue 1,Strasbourg,34,75.8,4.9,73.0,1351
+1286183,Tom Bischof,Bundesliga,Bayern München,38,75.7,0.9,13.0,1294
+1137670,Willian Pacho,Ligue 1,PSG,36,75.6,3.1,66.0,1915
+1598982,Gerard Martín,La Liga,Barcelona,36,75.4,4.7,111.0,2124
+201690,Lewis Dunk,Premier League,Brighton,36,73.0,4.5,142.0,2837
+940573,Eric García,La Liga,Barcelona,36,71.4,2.6,78.0,2730
+1119461,Loic Badé,Bundesliga,Leverkusen,35,71.3,6.0,111.0,1652
+705450,Jules Koundé,La Liga,Barcelona,32,70.1,2.2,55.0,2261
+196169,Marcos Alonso,La Liga,Celta Vigo,37,69.7,5.2,161.0,2770
+793907,Trevoh Chalobah,Premier League,Chelsea,36,68.7,5.8,178.0,2782
+614006,Rúben Dias,Premier League,Man City,34,68.5,4.9,117.0,2140
+197352,Juan Jesus,Serie A,Napoli,37,67.8,3.3,61.0,1678
+955406,William Saliba,Premier League,Arsenal,34,67.3,4.6,133.0,2615
+873573,Sam Beukema,Serie A,Napoli,33,67.2,3.1,58.0,1680
+664970,Waldemar Anton,Bundesliga,Dortmund,35,66.4,5.2,165.0,2880
+729093,Mathías Olivera,Serie A,Napoli,37,66.1,1.4,21.0,1369
+1367619,Dean Huijsen,La Liga,Real Madrid,36,65.9,5.7,129.0,2037
+921253,Ronald Araujo,La Liga,Barcelona,34,65.4,3.2,38.0,1061
+209405,Virgil van Dijk,Premier League,Liverpool,36,65.4,7.2,275.0,3420
+1257648,Aurèle Amenda,Bundesliga,Frankfurt,36,64.9,6.4,119.0,1676
+161012,Daley Blind,La Liga,,36,64.9,4.3,126.0,2610
+210683,Aïssa Mandi,Ligue 1,Lille,36,64.8,3.9,106.0,2427
+805451,Alessandro Bastoni,Serie A,Inter,37,64.7,3.2,80.0,2249
+1253852,Castello Lukeba,Bundesliga,RB Leipzig,36,64.1,5.1,124.0,2177
+1413963,Jacobo Ramón,Serie A,Como,34,63.6,4.0,122.0,2743
+362195,Alessio Romagnoli,Serie A,Lazio,36,63.0,4.5,134.0,2667
+1333331,Oliver Provstgaard,Serie A,Lazio,36,62.8,4.2,71.0,1527
+812652,Facundo Medina,Ligue 1,Marseille,37,62.8,3.6,54.0,1366
+278856,Willi Orbán,Bundesliga,RB Leipzig,34,62.7,7.4,243.0,2950
+1002058,Nico Schlotterbeck,Bundesliga,Dortmund,37,62.6,4.5,127.0,2520
+1362998,Abdukodir Khusanov,Premier League,Man City,34,62.4,3.5,56.0,1429
+628201,Robin Koch,Bundesliga,Frankfurt,35,62.3,6.6,209.0,2835
+958464,Leonardo Balerdi,Ligue 1,Marseille,34,62.0,4.5,101.0,1998
+521318,Manuel Akanji,Serie A,Inter,33,61.9,3.4,105.0,2820
+974618,Jan Paul van Hecke,Premier League,Brighton,34,61.6,5.3,189.0,3211
+1158945,Nuno Mendes,Ligue 1,PSG,38,61.6,1.3,18.0,1251
+1436942,Lucas Høgsberg,Ligue 1,Strasbourg,34,61.5,3.3,65.0,1796
+1173250,Arthur Theate,Bundesliga,Frankfurt,36,61.4,5.7,135.0,2143
+503659,Joachim Andersen,Premier League,Fulham,34,61.3,7.2,229.0,2877
+592102,Moussa Niakhaté,Ligue 1,Lyon,36,61.2,6.0,184.0,2758
+643724,Philipp Lienhart,Bundesliga,Freiburg,36,61.1,5.3,76.0,1300
+955529,Matheus Nunes,Premier League,Man City,32,60.4,3.1,100.0,2865
+917802,Wesley Fofana,Premier League,Chelsea,34,60.2,6.7,129.0,1726
+1190025,Alvaro Carreras,La Liga,Real Madrid,38,60.2,2.3,60.0,2334
+823018,Alessandro Buongiorno,Serie A,Napoli,37,60.1,4.0,113.0,2519
+867080,Jeff Chabot,Bundesliga,VfB Stuttgart,36,60.1,7.8,200.0,2296
+559065,Ramy Bensebaini,Bundesliga,Dortmund,37,60.1,5.0,85.0,1529
+355356,Marc-Oliver Kempf,Serie A,Como,36,60.0,5.3,138.0,2323
+1106074,Mario Gila,Serie A,Lazio,34,59.9,4.0,110.0,2481
+1523208,Sadibou Sané,Ligue 1,,34,59.6,6.0,129.0,1941
+710159,Ezri Konsa,Premier League,Aston Villa,34,59.4,3.6,122.0,3036
+411851,Robert Andrich,Bundesliga,Leverkusen,35,59.2,2.9,81.0,2547
+844425,Marc Guéhi,Premier League,Man City,37,59.1,4.7,164.0,3150
+1580528,Raúl Asencio,La Liga,Real Madrid,34,58.8,3.0,57.0,1706
+1178332,Ismaël Doukouré,Ligue 1,Strasbourg,36,58.7,3.3,76.0,2076
+497662,Carl Starfelt,La Liga,Celta Vigo,35,58.7,6.5,108.0,1492
+1435439,Javi Rodríguez,La Liga,Celta Vigo,33,58.5,3.4,97.0,2561
+291635,Pedro Bigas,La Liga,Elche,37,58.0,4.7,107.0,2068
+1107620,Jarell Quansah,Bundesliga,Leverkusen,33,57.8,3.5,89.0,2302
+1200630,Koni De Winter,Serie A,Milan,35,57.8,5.0,99.0,1798
+1406428,Christian Mawissa,Ligue 1,Monaco,37,57.7,3.7,49.0,1191
+1190113,Otávio,Ligue 1,Paris FC,36,57.2,6.2,131.0,1904
+860913,Jhon Lucumí,Serie A,Bologna,36,57.1,4.0,101.0,2287
+611223,Benjamin Pavard,Ligue 1,Marseille,33,57.1,3.5,75.0,1929
+445226,Jean-Philippe Gbamin,Ligue 1,,34,56.9,3.0,82.0,2488
+1192393,Victor Chust,La Liga,Elche,33,56.9,3.6,86.0,2165
+1487877,Finn Jeltsch,Bundesliga,VfB Stuttgart,34,56.7,4.1,69.0,1506
+1176780,Nnamdi Collins,Bundesliga,Frankfurt,33,56.7,3.4,57.0,1497
+570434,Diego Carlos,Serie A,Como,36,56.6,5.5,120.0,1948
+767789,Marco Friedl,Bundesliga,Werder Bremen,36,56.4,5.5,157.0,2549
+1252070,Nathan Ngoy,Ligue 1,Lille,34,56.4,3.7,99.0,2404
+820140,Ibrahima Konaté,Premier League,Liverpool,34,56.4,5.5,190.0,3100
+866708,Oumar Solet,Serie A,Udinese,37,56.3,3.8,125.0,2961
+889535,Yann Aurel Bisseck,Serie A,Inter,33,56.3,3.5,74.0,1922
+743533,Federico Valverde,La Liga,Real Madrid,32,56.2,1.7,51.0,2746
+526827,Konrad Laimer,Bundesliga,Bayern München,32,55.9,1.4,30.0,1997
+792645,Pau Torres,Premier League,Aston Villa,36,55.8,3.3,61.0,1676
+1073980,David Affengruber,La Liga,Elche,35,55.3,5.4,178.0,2953
+1079554,Anthony Rouault,Ligue 1,Rennes,37,55.2,5.8,111.0,1724
+1413846,Jorrel Hato,Premier League,Chelsea,38,55.2,3.1,39.0,1142
+950824,Josip Stanisic,Bundesliga,Bayern München,32,54.8,3.0,61.0,1855
+604088,Thilo Kehrer,Ligue 1,Monaco,33,54.6,4.0,104.0,2358
+819215,Lloyd Kelly,Serie A,Juventus,37,54.3,3.5,116.0,2998
+782502,Malang Sarr,Ligue 1,Lens,37,54.3,4.0,131.0,2925
+760712,Trent Alexander-Arnold,La Liga,Real Madrid,32,54.2,0.8,10.0,1163
+1073941,Lilian Brassier,Ligue 1,Rennes,37,54.1,3.1,78.0,2252
+807729,Reece James,Premier League,Chelsea,32,54.1,1.9,41.0,1961
+831474,Marin Pongracic,Serie A,Fiorentina,33,53.7,4.0,130.0,2917
+1131217,Pierre Kalulu,Serie A,Juventus,33,53.5,1.7,62.0,3282
+877401,Calvin Bassey,Premier League,Fulham,36,53.2,3.5,99.0,2532
+671203,Mario Hermoso,Serie A,Roma,37,53.1,3.4,79.0,2096
+266105,Clinton Mata,Ligue 1,Lyon,34,53.0,4.6,146.0,2836
+1202358,Giorgio Scalvini,Serie A,Atalanta,33,52.8,3.6,73.0,1817
+1643851,Karim Coulibaly,Bundesliga,Werder Bremen,36,52.8,4.5,107.0,2122
+1177779,Alidu Seidu,Ligue 1,Rennes,33,52.8,2.7,36.0,1185
+602563,Marcos Llorente,La Liga,Atlético Madrid,32,52.8,2.2,53.0,2184
+1254166,Alejandro Balde,La Liga,Barcelona,38,52.6,1.2,25.0,1874
+1048023,Strahinja Pavlovic,Serie A,Milan,37,52.6,3.7,117.0,2870
+488412,Clément Lenglet,La Liga,Atlético Madrid,36,52.4,4.7,73.0,1393
+420731,Gautier Lloris,Ligue 1,Le Havre,36,52.4,5.6,150.0,2400
+1323897,Marc Pubill,La Liga,Atlético Madrid,34,52.4,5.5,85.0,1382
+566158,Kevin Diks,Bundesliga,M'gladbach,37,52.4,4.8,132.0,2467
+1473534,Jérémy Jacquet,Ligue 1,Rennes,35,52.3,4.9,91.0,1673
+765998,Amos Pieper,Bundesliga,Werder Bremen,34,52.2,6.8,113.0,1504
+866516,Teun Koopmeiners,Serie A,Juventus,37,52.1,1.9,39.0,1819
+184521,Florian Lejeune,La Liga,Rayo Vallecano,34,51.8,6.4,229.0,3231
+940829,Carlos Augusto,Serie A,Inter,37,51.7,3.1,61.0,1753
+740944,Leo Østigard,Serie A,Genoa,35,51.6,7.4,215.0,2623
+557799,Duje Caleta-Car,La Liga,Real Sociedad,36,51.5,5.4,129.0,2150
+304345,Sead Kolasinac,Serie A,Atalanta,37,51.2,2.4,32.0,1219
+517346,Nico Elvedi,Bundesliga,M'gladbach,35,50.8,8.2,270.0,2967
+956682,Sven Botman,Premier League,Newcastle,36,50.8,6.9,141.0,1838
+1406645,Ismaëlo Ganiou,Ligue 1,Lens,33,50.8,5.0,112.0,2014
+883087,Ridle Baku,Bundesliga,RB Leipzig,32,50.8,3.2,88.0,2509
+1132355,Álvaro Núñez,La Liga,Celta Vigo,33,50.7,1.5,34.0,1984
+260964,Berat Djimsiti,Serie A,Atalanta,35,50.5,5.5,155.0,2527
+1580952,Vitor Reis,La Liga,,34,50.2,6.2,215.0,3138
+754126,Kevin Danso,Premier League,Tottenham,34,50.0,8.1,135.0,1491
+795179,Gabriel,Premier League,Arsenal,36,50.0,6.0,182.0,2751
+796974,Pascal Struijk,Premier League,Leeds,37,49.9,6.3,207.0,2937
+414906,Giovanni Di Lorenzo,Serie A,Napoli,32,49.8,1.8,46.0,2278
+749662,Fikayo Tomori,Serie A,Milan,33,49.8,3.5,100.0,2563
+1125187,Ramon Hendriks,Bundesliga,VfB Stuttgart,37,49.6,3.4,76.0,2022
+303912,Matthias Ginter,Bundesliga,Freiburg,34,49.6,6.1,193.0,2836
+787242,Evan N'Dicka,Serie A,Roma,35,49.6,4.6,138.0,2683
+1112511,Alejandro Francés,La Liga,,34,49.6,4.9,60.0,1103
+1343750,Renato Veiga,La Liga,Villarreal,36,49.6,5.7,156.0,2478
+845990,Ozan Kabak,Bundesliga,Hoffenheim,34,49.5,7.2,140.0,1745
+1523234,Jon Martín,La Liga,Real Sociedad,34,49.5,6.4,159.0,2250
+1429607,Kojo Peprah Oppong,Ligue 1,Nice,37,49.4,5.4,147.0,2428
+857269,Gleison Bremer,Serie A,Juventus,35,49.4,3.9,94.0,2175
+785411,Marcos Senesi,Premier League,Bournemouth,36,49.3,6.9,253.0,3290
+492116,Jordan Lefort,Ligue 1,Angers,36,49.2,5.2,177.0,3060
+844996,Matteo Gabbia,Serie A,Milan,35,49.0,5.5,156.0,2531
+1539619,Juma Bah,Ligue 1,Nice,35,48.9,6.6,143.0,1954
+191869,Kieran Trippier,Premier League,Newcastle,32,48.7,2.7,48.0,1592
+531327,Eric Smith,Bundesliga,,35,48.4,4.0,104.0,2314
+1276626,Samson Baidoo,Ligue 1,Lens,35,48.3,4.1,83.0,1827
+1053678,Mamadou Mbow,Ligue 1,Paris FC,36,48.3,5.3,160.0,2716
+1189288,Federico Gatti,Serie A,Juventus,35,48.3,5.2,63.0,1089
+806669,David Raum,Bundesliga,RB Leipzig,38,48.2,3.7,104.0,2556
+411617,Aymeric Laporte,La Liga,Athletic Club,36,48.2,5.5,127.0,2060
+1186015,Albian Hajdari,Bundesliga,Hoffenheim,36,48.0,6.1,165.0,2440
+462863,Karol Mets,Bundesliga,,37,47.9,5.8,124.0,1934
+939780,Isak Hien,Serie A,Atalanta,35,47.8,4.7,102.0,1965
+267371,Emerson,Ligue 1,Marseille,38,47.7,2.4,57.0,2111
+914103,Johan Vásquez,Serie A,Genoa,37,47.7,4.3,154.0,3217
+458976,Hauke Wahl,Bundesliga,,33,47.6,5.6,162.0,2591
+1529222,Pietro Comuzzo,Serie A,Fiorentina,34,47.6,5.4,102.0,1695
+614384,Maximilian Mittelstädt,Bundesliga,VfB Stuttgart,38,47.4,2.9,71.0,2189
+1097466,Micky van de Ven,Premier League,Tottenham,36,47.4,3.9,131.0,3043
+1395704,Guéla Doué,Ligue 1,Strasbourg,32,47.4,4.5,103.0,2063
+1107951,Cenk Özkacar,Bundesliga,Köln,37,47.4,5.9,117.0,1793
+789066,Cristian Romero,Premier League,Tottenham,34,47.4,4.5,94.0,1872
+708457,Léo Pétrot,La Liga,Elche,37,47.4,4.1,72.0,1568
+609516,Robin Le Normand,La Liga,Atlético Madrid,34,47.3,4.9,98.0,1783
+957118,Nuno Tavares,Serie A,Lazio,38,47.3,1.9,31.0,1471
+666954,Chidozie Awaziem,Ligue 1,,34,47.1,7.3,184.0,2254
+1244272,Arouna Sangante,Ligue 1,Le Havre,34,47.1,4.7,121.0,2333
+727897,Dávid Hancko,La Liga,Atlético Madrid,36,47.0,3.7,101.0,2434
+1413996,Luka Vuskovic,Bundesliga,Hamburger SV,35,47.0,9.3,251.0,2441
+722207,Rasmus Kristensen,Bundesliga,Frankfurt,33,46.8,3.4,58.0,1542
+1581722,Abdelhamid Aït Boudlal,Ligue 1,Rennes,34,46.7,5.6,87.0,1402
+935550,Torbjørn Heggem,Serie A,Bologna,36,46.7,4.3,102.0,2113
+1375810,Terry Yegbe,Ligue 1,,36,46.5,5.8,126.0,1966
+1279557,Clemens Riedel,La Liga,Espanyol,34,46.2,6.4,100.0,1397
+1137407,Malick Thiaw,Premier League,Newcastle,34,46.1,5.6,184.0,2964
+598355,Denis Zakaria,Ligue 1,Monaco,35,45.9,2.8,64.0,2033
+195305,Marc Bartra,La Liga,Real Betis,34,45.9,7.2,159.0,1978
+496042,Yerry Mina,Serie A,Cagliari,35,45.9,5.3,127.0,2153
+900523,Keven Schlotterbeck,Bundesliga,Augsburg,35,45.9,5.5,124.0,2031
+894802,Moritz Jenz,Bundesliga,,34,45.7,6.4,128.0,1789
+360918,Jonny Otto,La Liga,Deportivo Alavés,32,45.7,1.9,63.0,2998
+314605,Alberto Moreno,Serie A,Como,38,45.7,2.3,32.0,1234
+1191407,Aitor Paredes,La Liga,Athletic Club,36,45.6,4.2,76.0,1629
+1334767,Andrés Lopez,La Liga,Sevilla,34,45.6,5.9,83.0,1275
+1664722,Jaydee Canvot,Premier League,Crystal Palace,37,45.5,6.9,103.0,1334
+1555492,Abdoulaye Faye,Ligue 1,Lorient,37,45.5,5.7,91.0,1446
+357880,Andrew Robertson,Premier League,Liverpool,38,45.5,2.5,32.0,1172
+1337884,Konstantinos Koulierakis,Bundesliga,,36,45.4,5.9,162.0,2481
+839232,Fernando Calero,La Liga,Espanyol,34,45.3,5.2,124.0,2150
+1358581,Leny Yoro,Premier League,Man United,34,45.2,4.4,85.0,1739
+1327489,Kike Salas,La Liga,Sevilla,37,44.9,6.7,163.0,2203
+427438,Héctor Bellerín,La Liga,Real Betis,32,44.9,3.5,70.0,1820
+1250485,Tarik Muharemovic,Serie A,Sassuolo,36,44.9,7.0,222.0,2835
+951918,Philipp Sander,Bundesliga,M'gladbach,33,44.8,3.8,104.0,2454
+1383070,Daniel Elfadli,Bundesliga,Hamburger SV,37,44.7,4.3,60.0,1253
+1313884,Rafa Marín,La Liga,Villarreal,34,44.5,6.4,141.0,1980
+846392,Montassar Talbi,Ligue 1,Lorient,35,44.4,6.4,186.0,2610
+1197655,Lewis Hall,Premier League,Newcastle,38,44.4,3.2,77.0,2179
+935406,Luca Ranieri,Serie A,Fiorentina,37,44.3,4.6,127.0,2463
+1013277,Toti Gomes,Premier League,,37,44.2,6.0,95.0,1427
+961306,Nathan Collins,Premier League,Brentford,36,44.1,6.3,209.0,2972
+896402,José Copete,La Liga,Valencia,36,43.9,5.7,112.0,1760
+210389,Maxime Colin,Ligue 1,,38,43.9,2.4,45.0,1692
+1254147,Antoine Mendy,Ligue 1,Nice,33,43.9,5.1,120.0,2098
+640231,Antonio Raíllo,La Liga,,36,43.9,5.3,121.0,2070
+698653,Igor Zubeldia,La Liga,Real Sociedad,36,43.9,6.4,149.0,2082
+957107,Zé Pedro,Serie A,Cagliari,33,43.8,4.3,82.0,1705
+1318686,Alessandro Circati,Serie A,Parma,33,43.7,5.1,150.0,2666
+1225995,Robin Hranác,Bundesliga,Hoffenheim,34,43.7,6.2,155.0,2251
+1198712,Martin Vitík,Serie A,Bologna,34,43.7,6.3,93.0,1324
+1197250,Malo Gusto,Premier League,Chelsea,32,43.6,1.5,39.0,2267
+1800345,Tylel Tati,Ligue 1,,36,43.6,4.1,79.0,1724
+844477,Sergio Gómez,La Liga,Real Sociedad,38,43.5,2.4,72.0,2705
+1577843,Bruno Ogbus,Bundesliga,Freiburg,36,43.4,5.8,76.0,1175
+1053838,Morato,Premier League,Nottm Forest,36,43.3,5.8,87.0,1342
+478447,Adam Marusic,Serie A,Lazio,32,43.2,2.1,65.0,2783
+634110,Carlens Arcus,Ligue 1,Angers,32,43.0,2.9,66.0,2044
+604330,Sebastiano Luperto,Serie A,,37,42.9,4.7,159.0,3017
+1386006,Daniele Ghilardi,Serie A,Roma,37,42.9,4.6,56.0,1086
+80295,Yuri Berchiche,La Liga,Athletic Club,38,42.9,3.4,101.0,2709
+1186444,Charlie Cresswell,Ligue 1,Toulouse,35,42.9,6.1,173.0,2533
+950485,Maxence Lacroix,Premier League,Crystal Palace,35,42.6,7.3,252.0,3087
+814663,Alejandro Catena,La Liga,Osasuna,34,42.5,6.3,215.0,3073
+873956,Juan Miranda,Serie A,Bologna,38,42.4,2.6,74.0,2573
+521846,Martin Valjent,La Liga,,34,42.3,6.6,242.0,3309
+954962,David Carmo,La Liga,,36,42.2,7.5,149.0,1787
+1112072,Jon Pacheco,La Liga,Deportivo Alavés,36,42.1,5.3,103.0,1734
+949731,Gabriele Zappa,Serie A,Cagliari,33,42.1,2.5,45.0,1594
+873289,Marc Cucurella,Premier League,Chelsea,38,42.1,2.9,87.0,2710
+588687,Gianluca Mancini,Serie A,Roma,33,42.1,3.7,126.0,3066
+1520184,Mariano Troilo,Serie A,Parma,35,42.0,6.6,119.0,1628
+1669629,Honest Ahanor,Serie A,Atalanta,37,41.9,3.2,49.0,1374
+798029,Ladislav Krejcí,Premier League,,37,41.4,4.5,117.0,2361
+1641063,Noahkai Banks,Bundesliga,Augsburg,33,41.4,4.5,87.0,1726
+1353289,Ivan Smolcic,Serie A,Como,32,41.4,2.4,44.0,1665
+362694,Luke Shaw,Premier League,Man United,38,41.4,2.6,95.0,3231
+1428427,Nobel Mendy,La Liga,Rayo Vallecano,36,41.2,7.7,155.0,1804
+919435,Sepp van den Berg,Premier League,Brentford,36,41.0,6.4,195.0,2761
+700074,Jordan Torunarigha,Bundesliga,Hamburger SV,37,41.0,8.3,181.0,1965
+1194892,Arnau Martínez,La Liga,,32,40.9,4.2,124.0,2678
+1178325,Ousmane Camara,Ligue 1,Angers,34,40.8,5.8,176.0,2719
+861805,Jaka Bijol,Premier League,Leeds,35,40.7,7.6,160.0,1893
+952528,Adrián De La Fuente,La Liga,Levante,34,40.6,5.9,179.0,2710
+940743,Daniel Vivian,La Liga,Athletic Club,34,40.5,5.0,143.0,2563
+1188375,Natan,La Liga,Real Betis,36,40.5,7.0,217.0,2810
+799230,Federico Baschirotto,Serie A,,35,40.3,6.6,186.0,2541
+1531887,Pau Navarro,La Liga,Villarreal,34,40.2,5.1,108.0,1924
+1187734,Flavien Boyomo,La Liga,Osasuna,33,40.1,4.3,122.0,2545
+277771,Thomas Meunier,Ligue 1,Lille,32,40.1,2.5,52.0,1910
+1388678,Clément Akpa,Ligue 1,Auxerre,37,40.1,4.3,93.0,1941
+545905,Dani Calvo,La Liga,,36,40.0,8.1,145.0,1609
+255610,Harry Maguire,Premier League,Man United,34,39.9,5.7,105.0,1655
+1458711,Murillo,Premier League,Nottm Forest,36,39.9,5.5,130.0,2133
+1163501,Filippo Terracciano,Serie A,,33,39.9,3.5,117.0,3012
+1238058,Bashir Humphreys,Premier League,,37,39.8,4.8,84.0,1578
+750880,Ardian Ismajli,Serie A,Torino,35,39.8,7.6,160.0,1907
+279820,Matteo Bianchetti,Serie A,,37,39.8,5.7,140.0,2197
+1300526,Nico O'Reilly,Premier League,Man City,38,39.7,2.4,72.0,2648
+479217,David Costas,La Liga,,34,39.7,4.9,113.0,2064
+195750,Nicolás Tagliafico,Ligue 1,Lyon,38,39.6,2.4,35.0,1310
+1343053,Abdoul Ouattara,Ligue 1,Strasbourg,32,39.6,1.9,37.0,1765
+950829,Chris Richards,Premier League,Crystal Palace,33,39.6,6.2,196.0,2826
+807148,Luca Pellegrini,Serie A,Lazio,38,39.6,1.6,26.0,1476
+1311985,César Tárrega,La Liga,Valencia,34,39.5,6.7,194.0,2597
+1338016,Valentín Gómez,La Liga,Real Betis,38,39.5,5.4,113.0,1875
+1051097,Matteo Ruggeri,La Liga,Atlético Madrid,38,39.2,3.3,65.0,1775
+1407468,Santiago Mouriño,La Liga,Villarreal,32,39.2,4.8,127.0,2384
+1178512,Chrislain Matsima,Bundesliga,Augsburg,35,39.0,5.6,92.0,1490
+426892,Hamari Traoré,Ligue 1,Paris FC,32,39.0,3.5,45.0,1153
+672469,Ben Chilwell,Ligue 1,Strasbourg,38,39.0,3.0,53.0,1602
+723564,Igor Silva,Ligue 1,Lorient,37,38.9,3.3,44.0,1212
+1190029,Thomas Kristensen,Serie A,Udinese,33,38.9,7.2,198.0,2475
+717174,Joe Rodon,Premier League,Leeds,34,38.6,5.6,185.0,2953
+662428,Antonee Robinson,Premier League,Fulham,38,38.6,3.3,55.0,1492
+815465,Romain Perraud,Ligue 1,Lille,38,38.6,1.9,47.0,2248
+637716,Bernardo,Bundesliga,Hoffenheim,38,38.5,5.0,130.0,2318
+726345,Nahuel Molina,La Liga,Atlético Madrid,32,38.4,2.2,32.0,1321
+658240,Cédric Zesiger,Bundesliga,Augsburg,37,38.2,5.9,118.0,1812
+974268,Daniel Ballard,Premier League,Sunderland,34,38.0,7.8,185.0,2148
+1384881,Álex Valle,Serie A,Como,38,38.0,2.3,52.0,2025
+561046,Ruben Aguilar,Ligue 1,Lens,62,37.9,1.6,31.0,1730
+695062,Javi Galán,La Liga,Osasuna,38,37.9,2.9,58.0,1807
+867225,Zeki Çelik,Serie A,Roma,62,37.8,2.2,68.0,2730
+1233931,Quentin Merlin,Ligue 1,Rennes,38,37.6,2.0,56.0,2532
+1329406,Jeanuël Belocian,Bundesliga,,33,37.6,4.1,70.0,1543
+469804,Kenny Tete,Premier League,Fulham,32,37.5,3.4,68.0,1794
+937412,Jay Idzes,Serie A,Sassuolo,34,37.5,5.6,191.0,3063
+941953,Saúl Coco,Serie A,Torino,37,37.5,5.0,172.0,3090
+924485,Mark McKenzie,Ligue 1,Toulouse,33,37.4,3.7,99.0,2427
+178753,Nemanja Gudelj,La Liga,Sevilla,35,37.4,4.9,127.0,2348
+1137667,Piero Hincapié,Premier League,Arsenal,38,37.4,4.4,88.0,1792
+1605748,Matías Moreno,La Liga,Levante,36,37.2,5.1,129.0,2256
+1134871,Maxim De Cuyper,Premier League,Brighton,38,37.1,1.8,28.0,1414
+448865,Brendan Chardonnet,Ligue 1,Brest,34,37.1,6.5,183.0,2547
+820712,Koffi Kouao,Ligue 1,,32,37.1,2.7,69.0,2273
+824635,Diogo Leite,Bundesliga,Union Berlin,37,37.0,6.6,144.0,1970
+769525,Caio Henrique,Ligue 1,Monaco,38,36.8,1.9,32.0,1533
+656491,Rasmus Nicolaisen,Ligue 1,Toulouse,37,36.8,5.3,152.0,2590
+659490,Gabriel Suazo,La Liga,Sevilla,38,36.7,2.0,47.0,2096
+784448,Thibault De Smet,Ligue 1,Paris FC,38,36.6,4.1,52.0,1147
+1195281,Milos Kerkez,Premier League,Liverpool,38,36.4,2.8,71.0,2260
+715301,Jonathan Clauss,Ligue 1,Nice,62,36.3,2.3,65.0,2531
+988805,Pep Chavarría,La Liga,Rayo Vallecano,38,36.3,2.9,86.0,2681
+1097497,Darlin Yongwa,Ligue 1,Lorient,37,36.3,2.2,32.0,1305
+303905,Dominik Kohr,Bundesliga,Mainz,37,36.1,5.1,133.0,2345
+1250443,Maxime Estève,Premier League,,36,35.9,6.8,221.0,2937
+1002617,Saud Abdulhamid,Ligue 1,Lens,62,35.8,1.3,19.0,1345
+729731,Matty Cash,Premier League,Aston Villa,32,35.5,2.5,84.0,3020
+402830,Guillermo Maripán,Serie A,Torino,35,35.5,6.3,151.0,2145
+766611,Nikola Milenkovic,Premier League,Nottm Forest,34,35.5,5.8,218.0,3375
+941573,Pedro Porro,Premier League,Tottenham,32,35.4,3.3,102.0,2798
+1436436,Alessandro Marcandalli,Serie A,Genoa,33,35.4,3.6,105.0,2599
+1060604,Abner,Ligue 1,Lyon,38,35.3,1.7,40.0,2154
+361712,Adam Dzwigala,Bundesliga,,33,35.2,5.4,78.0,1295
+771630,Gideon Mensah,Ligue 1,Auxerre,38,35.1,2.8,72.0,2333
+865931,Max Kilman,Premier League,,36,34.9,6.4,111.0,1559
+667788,Benedikt Gimber,Bundesliga,,36,34.8,5.6,89.0,1437
+970578,Andrei Ratiu,La Liga,Rayo Vallecano,32,34.8,2.6,80.0,2804
+1202595,Warmed Omari,Bundesliga,Hamburger SV,33,34.8,4.7,84.0,1607
+889536,Timothy Weah,Ligue 1,Marseille,32,34.8,1.0,26.0,2263
+423624,Patrick Mainka,Bundesliga,,34,34.7,7.7,261.0,3060
+1177358,Adrien Truffert,Premier League,Bournemouth,38,34.7,3.8,143.0,3380
+1133081,Sinaly Diomandé,Ligue 1,Auxerre,34,34.7,4.8,114.0,2134
+970243,Mats Wieffer,Premier League,Brighton,32,34.6,3.3,71.0,1908
+966026,Ian Maatsen,Premier League,Aston Villa,38,34.6,3.6,64.0,1599
+959407,James Hill,Premier League,Bournemouth,34,34.5,7.2,168.0,2104
+604089,Ainsley Maitland-Niles,Ligue 1,Lyon,32,34.4,2.6,72.0,2485
+968029,Lautaro Valenti,Serie A,Parma,37,34.3,5.8,144.0,2251
+1487894,Nhoa Sangui,Ligue 1,Paris FC,38,34.3,2.9,56.0,1733
+719219,Konstantinos Mavropanos,Premier League,,34,34.3,6.9,194.0,2528
+881640,Lutsharel Geertruida,Premier League,Sunderland,32,34.2,2.5,47.0,1685
+244811,Davide Zappacosta,Serie A,Atalanta,62,34.2,1.3,37.0,2580
+188058,Daniel Burn,Premier League,Newcastle,36,34.2,6.2,152.0,2199
+992052,Thierry Correia,La Liga,Valencia,32,34.2,1.7,27.0,1394
+1105912,Riccardo Calafiori,Premier League,Arsenal,38,34.1,2.6,50.0,1707
+1098365,Jorge Herrando,La Liga,Osasuna,36,34.0,6.1,108.0,1598
+243138,James Tarkowski,Premier League,Everton,34,34.0,6.5,242.0,3330
+751998,Omar Alderete,Premier League,Sunderland,36,34.0,7.0,217.0,2802
+942381,Jurriën Timber,Premier League,Arsenal,32,33.9,1.9,53.0,2457
+831044,Hjalmar Ekdal,Premier League,,34,33.9,7.3,125.0,1539
+442602,Denis Vavro,Bundesliga,,34,33.9,10.9,142.0,1174
+1074476,Woyo Coulibaly,Serie A,Sassuolo,32,33.8,1.5,18.0,1048
+955214,Jean-Clair Todibo,Premier League,,36,33.8,4.9,98.0,1817
+1180321,Devyne Rensch,Serie A,Roma,62,33.7,2.8,37.0,1180
+1249284,Jon Aramburu,La Liga,Real Sociedad,32,33.7,3.1,95.0,2778
+465750,Timothy Castagne,Premier League,Fulham,32,33.6,3.2,65.0,1842
+774448,Ferdi Kadioglu,Premier League,Brighton,38,33.6,2.3,81.0,3134
+1052898,Destiny Udogie,Premier League,Tottenham,38,33.6,1.7,25.0,1340
+750734,Dodô,Serie A,Fiorentina,32,33.5,1.7,59.0,3139
+860592,Sebastian Walukiewicz,Serie A,Sassuolo,32,33.4,3.4,108.0,2855
+426393,Adrien Tamèze,Serie A,Torino,33,33.3,2.9,36.0,1117
+734042,Kyle Walker-Peters,Premier League,,32,33.3,2.2,34.0,1380
+857120,Ayumu Seko,Ligue 1,Le Havre,35,33.3,4.0,116.0,2625
+1287489,Bamo Meité,Ligue 1,Lorient,33,33.2,5.2,114.0,1979
+1281461,José Ángel Carmona,La Liga,Sevilla,32,33.2,2.5,71.0,2564
+751550,Diogo Dalot,Premier League,Man United,32,33.1,3.2,92.0,2616
+848034,Santiago Bueno,Premier League,,35,33.1,4.1,116.0,2553
+1192406,Lorenz Assignon,Bundesliga,VfB Stuttgart,32,33.1,2.6,31.0,1092
+1427819,Hugo Rincón,La Liga,,32,33.0,2.6,50.0,1741
+1206806,Kialonda Gaspar,Serie A,Lecce,34,32.9,6.9,141.0,1830
+924610,Yukinari Sugawara,Bundesliga,Werder Bremen,32,32.9,2.6,71.0,2432
+169586,Leandro Cabrera,La Liga,Espanyol,36,32.8,5.9,218.0,3330
+290410,Michael Keane,Premier League,Everton,36,32.7,7.1,203.0,2590
+1258292,Nicolò Bertola,Serie A,Udinese,33,32.7,4.4,86.0,1760
+860314,Nahuel Tenaglia,La Liga,Deportivo Alavés,34,32.7,5.0,180.0,3239
+1395447,Nathaniel Brown,Bundesliga,Frankfurt,38,32.6,1.5,44.0,2657
+1574492,Tiago Gabriel,Serie A,Lecce,36,32.5,6.8,243.0,3220
+159833,Kyle Walker,Premier League,,32,32.4,3.0,102.0,3097
+1199947,Leopold Querfeld,Bundesliga,Union Berlin,35,32.4,7.3,220.0,2704
+966018,Jeremie Frimpong,Premier League,Liverpool,32,32.3,1.1,13.0,1039
+600524,Reinildo,Premier League,Sunderland,38,32.0,3.7,81.0,1969
+1289961,Adam Obert,Serie A,Cagliari,38,32.0,3.7,113.0,2782
+902651,Raoul Bellanova,Serie A,Atalanta,62,32.0,1.6,24.0,1374
+837061,Krépin Diatta,Ligue 1,Monaco,32,32.0,2.7,30.0,1011
+951765,Armel Bella-Kotchap,Serie A,,35,31.9,5.7,86.0,1347
+1208708,Omar El Hilali,La Liga,Espanyol,32,31.9,3.0,95.0,2828
+1401205,Michel Diaz,Ligue 1,Brest,36,31.8,5.8,100.0,1560
+279461,Kenny Lala,Ligue 1,Brest,32,31.6,2.6,82.0,2792
+474673,Johan Mojica,La Liga,,38,31.6,2.8,84.0,2725
+839893,Andoni Gorosabel,La Liga,Athletic Club,32,31.5,2.6,39.0,1358
+115591,Ricardo Rodríguez,La Liga,Real Betis,38,31.3,3.9,67.0,1546
+530197,Manolis Saliakas,Bundesliga,,62,31.2,2.1,26.0,1110
+894803,Djed Spence,Premier League,Tottenham,38,31.2,2.3,52.0,2056
+1159181,Javi López,La Liga,,38,31.1,2.9,55.0,1712
+307317,Vladimír Coufal,Bundesliga,Hoffenheim,32,31.1,3.2,108.0,3017
+477588,Álex Moreno,La Liga,,38,31.0,3.7,104.0,2558
+1080669,Nadir Zortea,Serie A,Bologna,32,30.9,1.9,38.0,1811
+304455,Joël Veltman,Premier League,Brighton,32,30.9,3.8,44.0,1050
+1353457,Arthur,Bundesliga,Leverkusen,62,30.6,2.2,28.0,1132
+1078788,Neco Williams,Premier League,Nottm Forest,38,30.4,2.5,88.0,3206
+195416,Antonio Caracciolo,Serie A,,35,30.4,5.6,192.0,3074
+1333066,Rahim Alhassane,La Liga,,38,30.3,3.7,70.0,1710
+242156,Djibril Sidibé,Ligue 1,Toulouse,62,30.2,2.0,48.0,2169
+602304,Nordi Mukiele,Premier League,Sunderland,34,30.2,5.0,156.0,2787
+1291325,Lucas Pires,Premier League,,38,30.1,2.5,39.0,1406
+763970,Valentin Rosier,La Liga,Osasuna,32,30.1,3.1,88.0,2554
+659272,Julian Ryerson,Bundesliga,Dortmund,62,29.7,1.6,41.0,2272
+149219,Christian Kabasele,Serie A,Udinese,35,29.6,6.3,157.0,2256
+179873,Loïc Négo,Ligue 1,Le Havre,32,29.5,3.5,90.0,2340
+640238,Nacho Vidal,La Liga,,32,29.5,3.1,79.0,2272
+518346,Robin Gosens,Serie A,Fiorentina,38,29.3,3.1,66.0,1893
+927646,Adrià Pedrosa,La Liga,Elche,59,29.3,3.3,40.0,1084
+935380,Enrico Del Prato,Serie A,Parma,33,29.3,3.3,109.0,2953
+307209,Lukas Kübler,Bundesliga,Freiburg,32,29.2,4.1,73.0,1593
+683473,Kelvin Amian,Ligue 1,,32,29.2,3.3,72.0,1962
+1037537,Jesús Areso,La Liga,Athletic Club,32,29.0,3.1,51.0,1504
+240537,Danny da Costa,Bundesliga,Mainz,33,28.9,5.2,157.0,2697
+897315,Simone Canestrelli,Serie A,,37,28.8,5.2,186.0,3201
+874025,Vitaliy Mykolenko,Premier League,Everton,38,28.8,4.4,145.0,2960
+1158512,Juanlu Sánchez,La Liga,Sevilla,62,28.7,1.4,32.0,1993
+210111,Lucas Digne,Premier League,Aston Villa,38,28.7,3.0,61.0,1852
+1281090,Philipp Treu,Bundesliga,Freiburg,32,28.7,1.7,42.0,2188
+1281108,Jordy Makengo,Bundesliga,Freiburg,38,28.7,4.0,52.0,1173
+676533,Aitor Ruibal,La Liga,Real Betis,32,28.6,2.2,45.0,1814
+724196,Danilho Doekhi,Bundesliga,Union Berlin,33,28.6,5.6,189.0,3060
+1403692,Youssef Enriquez,La Liga,Deportivo Alavés,38,28.6,2.5,37.0,1332
+1098243,Yanis Zouaoui,Ligue 1,Le Havre,38,28.4,2.3,59.0,2348
+391058,José Gayà,La Liga,Valencia,38,28.3,3.1,86.0,2461
+1279034,Aaron Zehnter,Bundesliga,,38,28.3,2.7,44.0,1458
+928454,Josha Vagnoman,Bundesliga,VfB Stuttgart,32,28.3,2.8,49.0,1586
+687568,Lucas Ahijado,La Liga,,32,28.1,2.6,31.0,1091
+776594,Victor Nelsson,Serie A,,35,28.1,7.1,261.0,3315
+552718,Kristoffer Ajer,Premier League,Brentford,34,28.1,5.9,119.0,1807
+1230286,Daouda Guindo,Ligue 1,Brest,38,28.1,2.4,45.0,1687
+1130330,Josh Doig,Serie A,Sassuolo,38,28.1,2.5,54.0,1919
+1059657,Sergi Cardona,La Liga,Villarreal,38,27.6,2.7,58.0,1965
+1393669,Quilindschy Hartman,Premier League,,38,27.4,3.2,66.0,1830
+1526689,Álex Jiménez,Premier League,Bournemouth,32,27.0,1.6,41.0,2323
+1200657,Yerson Mosquera,Premier League,,33,26.9,4.8,114.0,2142
+1429912,Michael Kayode,Premier League,Brentford,32,26.7,2.7,99.0,3264
+1056071,Victor Parada,La Liga,Deportivo Alavés,37,26.2,3.4,81.0,2151
+1080917,Omar Traoré,Bundesliga,,32,26.2,1.6,27.0,1500
+1018564,Nicolás Capaldo,Bundesliga,Hamburger SV,33,26.1,2.8,63.0,2009
+1398483,Lukas Ullrich,Bundesliga,M'gladbach,38,26.1,2.9,42.0,1306
+571379,Marnon-Thomas Busch,Bundesliga,,32,25.8,4.0,86.0,1912
+1327298,Saël Kumbedi,Bundesliga,,32,25.8,3.4,69.0,1805
+523193,Josh Laurent,Premier League,,33,25.7,2.0,39.0,1759
+1451265,Malick Diouf,Premier League,,38,25.6,3.9,116.0,2711
+773991,Ryan Sessegnon,Premier League,Fulham,38,25.6,3.2,64.0,1822
+1292354,Théo Le Bris,Ligue 1,Lorient,62,25.6,2.0,42.0,1898
+710158,James Justin,Premier League,Leeds,33,25.6,4.3,90.0,1896
+526968,Pacha Espino,La Liga,Rayo Vallecano,38,25.5,1.9,32.0,1480
+642534,Jonas Föhrenbach,Bundesliga,,38,25.4,3.8,98.0,2327
+629594,Alfonso Pedraza,La Liga,Villarreal,38,25.3,2.1,39.0,1690
+583659,Arturo Calabresi,Serie A,,33,25.3,4.1,69.0,1516
+193901,Stefan Bell,Bundesliga,Mainz,35,25.3,8.9,103.0,1041
+1334805,Lamine Sy,Ligue 1,Auxerre,32,25.3,2.2,38.0,1533
+1235086,Kristoffer Lund Hansen,Bundesliga,Köln,38,25.3,3.9,99.0,2283
+959696,Joseph Scally,Bundesliga,M'gladbach,62,25.2,2.7,78.0,2611
+562892,Rico Henry,Premier League,Brentford,38,25.1,2.8,41.0,1328
+1285784,Bradley Locko,Ligue 1,Brest,38,25.1,2.1,30.0,1284
+566187,Ali Abdi,Ligue 1,Nice,38,24.9,2.1,27.0,1165
+443966,Jeremy Toljan,La Liga,Levante,32,24.8,2.6,93.0,3173
+865010,Nicolas Cozza,Ligue 1,,37,24.7,3.7,95.0,2325
+1185260,Jamil Siebert,Serie A,Lecce,34,24.6,7.6,143.0,1700
+859282,Daniel Muñoz,Premier League,Crystal Palace,62,24.5,3.6,97.0,2403
+304354,Janik Haberer,Bundesliga,Union Berlin,62,24.4,2.3,43.0,1652
+760320,Aaron Wan-Bissaka,Premier League,,32,24.4,4.1,94.0,2084
+1201760,Marvin Senaya,Ligue 1,Auxerre,32,24.1,3.9,77.0,1784
+1327156,Jacques Ekomié,Ligue 1,Angers,38,24.1,2.0,49.0,2240
+673356,Pablo Maffeo,La Liga,,32,24.0,3.3,98.0,2672
+1052330,Manuel Sánchez,La Liga,Levante,38,23.9,2.6,82.0,2818
+160447,Adam Smith,Premier League,Bournemouth,32,23.7,3.2,38.0,1076
+1249665,Nicolás Valentini,Serie A,,37,23.6,6.3,99.0,1406
+355358,Christian Günter,Bundesliga,Freiburg,38,23.5,1.9,33.0,1550
+1112702,Arkadiusz Pyrka,Bundesliga,,62,23.4,3.0,87.0,2580
+879065,Antonino Gallo,Serie A,Lecce,38,23.4,3.7,125.0,3058
+1067763,Trai Hume,Premier League,Sunderland,32,23.4,2.9,99.0,3037
+1098607,Jake O'Brien,Premier League,Everton,32,23.0,4.1,144.0,3124
+1395964,Carlos Romero,La Liga,Espanyol,38,22.6,2.1,73.0,3195
+1203189,Fredrik Oppegård,Ligue 1,Auxerre,59,22.6,1.7,24.0,1248
+936140,Sebastian Sebulonsen,Bundesliga,Köln,33,22.5,3.0,84.0,2505
+166733,Christopher Trimmel,Bundesliga,Union Berlin,62,22.2,3.6,75.0,1869
+1185609,Robin Fellhauer,Bundesliga,Augsburg,62,21.9,2.2,70.0,2810
+421365,Djené,La Liga,Getafe,33,21.8,5.0,145.0,2585
+789646,Jayden Bogle,Premier League,Leeds,62,21.6,2.3,73.0,2802
+1575945,Oso,La Liga,Sevilla,59,21.3,1.1,17.0,1409
+1306664,Danilo Veiga,Serie A,Lecce,32,21.1,4.1,136.0,3022
+566425,Domingos Duarte,La Liga,Getafe,35,21.1,6.5,212.0,2928
+175311,Kiko,La Liga,Getafe,51,20.7,2.0,44.0,2020
+1010426,Keane Lewis-Potter,Premier League,Brentford,38,20.2,1.7,37.0,1968
+956921,Abdelkabir Abqar,La Liga,Getafe,33,19.9,5.1,82.0,1440
+488718,Diego Rico,La Liga,Getafe,38,19.4,3.0,59.0,1753
+556029,Marius Wolf,Bundesliga,Augsburg,62,19.2,2.2,25.0,1013
+935622,Marcus Holmgren Pedersen,Serie A,Torino,62,18.0,1.0,23.0,2135
+1049679,David Møller Wolfe,Premier League,,38,16.6,2.7,31.0,1049
+1102289,Juan Iglesias,La Liga,Getafe,59,15.7,4.0,141.0,3189
